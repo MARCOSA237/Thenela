@@ -1,0 +1,110 @@
+/* Variables de couleurs */
+:root {
+    --bg-color: #0f0f0f;
+    --card-bg: #1e1e1e;
+    --text-color: #ffffff;
+    --accent-color: #1DB954; /* Vert Spotify */
+    --secondary-text: #b3b3b3;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 90%;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* En-tête */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    background: #444; /* Remplacer par une image : background-image: url('...'); */
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    border: 3px solid var(--accent-color);
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.profile-img img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 { font-size: 2rem; margin-bottom: 5px; }
+.tagline { color: var(--secondary-text); margin-bottom: 30px; }
+
+/* Biographie */
+.bio { margin-bottom: 40px; line-height: 1.6; color: var(--secondary-text); }
+h2 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; color: var(--text-color); }
+
+/* Boutons de liens */
+.links { display: flex; flex-direction: column; gap: 15px; margin-bottom: 40px; }
+
+.btn {
+    background-color: var(--card-bg);
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    transition: transform 0.2s, background 0.2s;
+    display: block;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background-color: #2a2a2a;
+}
+
+.btn .desc {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--secondary-text);
+}
+
+/* Grille Discographie */
+.album-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.album-card {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.album-cover {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #333; /* Remplacer par l'image de la pochette */
+    border-radius: 8px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.album-card h3 { font-size: 0.9rem; margin: 5px 0; }
+.album-card p { font-size: 0.8rem; color: var(--secondary-text); }
+.album-cover:hover{
+    transform: translate(-5px);
+    transition: 0.3s;
+}
+
+footer { margin-top: 50px; font-size: 0.8rem; color: var(--secondary-text); }

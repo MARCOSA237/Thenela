@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albums | Thenella</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Structure de la carte d'album */
+        .album-list-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            display: flex; /* Active l'alignement côte à côte */
+            align-items: center; /* Centre verticalement le texte par rapport à l'image */
+            gap: 20px; /* Espace entre l'image et le texte */
+            text-align: left;
+        }
+
+        /* Style de l'image à gauche */
+        .album-img {
+            width: 120px; /* Taille fixe pour l'image */
+            height: 120px;
+            object-fit: cover; /* Évite de déformer l'image */
+            border-radius: 10px;
+            flex-shrink: 0; /* Empêche l'image de rétrécir */
+        }
+
+        /* Conteneur du texte à droite */
+        .album-info {
+            flex: 1; /* Prend tout l'espace restant */
+        }
+
+        .album-info h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        /* Adaptation pour mobile (empiler les éléments sur petits écrans) */
+        @media (max-width: 600px) {
+            .album-list-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            .album-img {
+                width: 100%;
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mes Albums</h1>
+            <a href="index.html" style="color: #fff; text-decoration: underline;">← Retour à l'accueil</a>
+        </header>
+
+        <section class="links">
+            
+            <div class="album-list-item">
+                <img src="télécharger (1).webp" alt="Une Autre Dimension" class="album-img">
+                <div class="album-info">
+                    <h3>Une Autre Dimension (2024)</h3>
+                    <p>Album gospel de Thenella Officiel, composé de 6 titres qui célèbrent la louange et l’adoration.</p>
+                    <a href="https://music.apple.com/us/album/une-autre-dimension/1786566551" class="btn" style="display: inline-block; padding: 8px 15px; font-size: 0.9em;">Écouter</a>
+                </div>
+            </div>
+
+            <div class="album-list-item">
+                <img src="OIP.webp" alt="Coeur Nouveau" class="album-img">
+                <div class="album-info">
+                    <h3>Coeur Nouveau (2019)</h3>
+                    <p>Cet album est le plus connu de Thenella et symbolise la transformation et le renouvellement spirituel. Les chansons de cet album inspirent et encouragent les croyants dans leur marche de foi, illustrant comment Dieu peut renouveler un cœur brisé en un "Cœur Nouveau".</p>
+                    <a href="https://open.spotify.com/album/5uQ1cHvxJYJTjylRR1xlqz" class="btn" style="display: inline-block; padding: 8px 15px; font-size: 0.9em;">Écouter</a>
+                </div>
+            </div>
+
+            <div class="album-list-item">
+                <img src="télécharger.webp" alt="Coeur Nouveau" class="album-img">
+                <div class="album-info">
+                    <h3>La Guerison (2024)</h3>
+                    <p>Un album comportant 23 singles où l'artiste invite à une profonde communion spirituelle.</p>
+                    <a href="#" class="btn" style="display: inline-block; padding: 8px 15px; font-size: 0.9em;">Écouter</a>
+                </div>
+            </div>
+            
+        </section>
+
+        <footer>
+            <p>© 2026 Thenella</p>
+        </footer>
+    </div>
+</body>
+</html>
